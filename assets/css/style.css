@@ -102,20 +102,19 @@ a {
 }
 
 .welcome-logo-wrap {
-  width: 84px;
-  height: 84px;
-  margin: 0 auto 16px;
-  padding: 6px;
-  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  padding: 10px 22px;
+  border-radius: 16px;
   background: var(--porcelain);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-  display: grid;
-  place-items: center;
 }
 
 .welcome-logo {
-  width: 70px;
-  height: 70px;
+  height: 46px;
+  width: auto;
   object-fit: contain;
 }
 
@@ -236,11 +235,10 @@ a {
   gap: 11px;
 }
 
-.brand img {
-  border-radius: 10px;
-  background: var(--white);
-  padding: 2px;
-  border: 1px solid var(--border-soft);
+.brand-logo-full {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
 }
 
 .brand-text {
@@ -713,10 +711,14 @@ a {
   margin-bottom: 28px;
 }
 
-.tribute-signature img {
-  border-radius: 12px;
+.tribute-signature img,
+.sig-logo-full {
+  height: 36px;
+  width: auto;
+  border-radius: 10px;
   background: var(--porcelain);
-  padding: 4px;
+  padding: 6px 12px;
+  object-fit: contain;
 }
 
 .sig-name {
